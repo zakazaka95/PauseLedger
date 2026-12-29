@@ -1,0 +1,42 @@
+{
+  "elapsed": 110,
+  "target": 80,
+  "cap": 40,
+  "events": [
+    {
+      "at": 10,
+      "staff": "Work is blocked until you send the missing source file. Please upload it."
+    },
+    {
+      "at": 24,
+      "staff": "We still cannot proceed without the source file. Please attach it."
+    },
+    {
+      "at": 45,
+      "reply": true
+    },
+    {
+      "at": 61,
+      "staff": "Rendering is running. You do not need to do anything."
+    },
+    {
+      "at": 88,
+      "staff": "We cannot finish until you choose the output size. Please choose one."
+    },
+    {
+      "at": 101,
+      "reply": true
+    }
+  ],
+  "labels": {
+    "m0": "ASK",
+    "m1": "ASK",
+    "m3": "INFO",
+    "m4": "ASK"
+  },
+  "expected": {
+    "decision": "ON_TIME",
+    "active": 70,
+    "paused": 40
+  }
+}

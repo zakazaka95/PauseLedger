@@ -1,0 +1,294 @@
+{
+  "chainId": 61997,
+  "testnetOnly": true,
+  "transactionValue": "0",
+  "scope": "One two-account walkthrough per contract using the public example.json fixture.",
+  "name": "PauseLedger",
+  "sourceFile": "pauseledger/PauseLedger.py",
+  "transactions": {
+    "deployment": {
+      "hash": "0xca6fc8a47492aaa0ddfa246ad332a9f5b36b1519afe32df12952632492814664",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xca6fc8a47492aaa0ddfa246ad332a9f5b36b1519afe32df12952632492814664",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "propose": {
+      "hash": "0xec6aac8f851438de45933494c67d3af6e5dfd3c75d5b386da347e44a278d2444",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xec6aac8f851438de45933494c67d3af6e5dfd3c75d5b386da347e44a278d2444",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    },
+    "attest": {
+      "hash": "0xf1ca59494954d39b96b1d0519325e097573aa03d2d84afb16862cde58b67f32f",
+      "successful": true,
+      "status": "FINALIZED",
+      "explorerUrl": "https://explorer-studio-dev.genlayer.com/tx/0xf1ca59494954d39b96b1d0519325e097573aa03d2d84afb16862cde58b67f32f",
+      "consensusAccepted": true,
+      "consensusOutcome": "accepted",
+      "consensusResult": "MAJORITY_AGREE"
+    }
+  },
+  "state": "COMPLETE",
+  "basicPathSuccessful": true,
+  "address": "0x337400c02F9Bb5baEf6DF7E5CabB2D1851A65FAC",
+  "contractAddress": "0x337400c02F9Bb5baEf6DF7E5CabB2D1851A65FAC",
+  "contractUrl": "https://explorer-studio-dev.genlayer.com/address/0x337400c02F9Bb5baEf6DF7E5CabB2D1851A65FAC",
+  "sourceSha256": "d5e2cb9c7622043e3d4afb5b6eb0b6063072364f6219480f0cddbcedb545d970",
+  "deployedSourceNormalizedSha256": "e2f53f9fec62c7a387d1ee915a97386babeebce8c19641826f1efc37879be53d",
+  "deploymentTxHash": "0xca6fc8a47492aaa0ddfa246ad332a9f5b36b1519afe32df12952632492814664",
+  "isolatedTestOwner": "0xF53243635cB282Aa2A44e7ad2C4C40E211EbDD24",
+  "isolatedPeer": "0x2F63c0C89C2D0B38F0a848fD026c88d0576761C0",
+  "deployedSourceVerified": true,
+  "matchingDeployedSource": true,
+  "proofRelativeDirectory": "pauseledger",
+  "propose": {
+    "hash": "4bb7578374d77fae1b97daf3b7ad80ef423fdac2e644876ed2f30d56af1ad6a2",
+    "log": {
+      "cap": 40,
+      "chain": 61997,
+      "contract": "0x337400c02f9bb5baef6df7e5cabb2d1851a65fac",
+      "end": 110,
+      "events": [
+        {
+          "at": 10,
+          "staff": "Work is blocked until you send the missing source file. Please upload it."
+        },
+        {
+          "at": 24,
+          "staff": "We still cannot proceed without the source file. Please attach it."
+        },
+        {
+          "at": 45,
+          "reply": true
+        },
+        {
+          "at": 61,
+          "staff": "Rendering is running. You do not need to do anything."
+        },
+        {
+          "at": 88,
+          "staff": "We cannot finish until you choose the output size. Please choose one."
+        },
+        {
+          "at": 101,
+          "reply": true
+        }
+      ],
+      "id": 0,
+      "owner": "0xf53243635cb282aa2a44e7ad2c4c40e211ebdd24",
+      "peer": "0x2f63c0c89c2d0b38f0a848fd026c88d0576761c0",
+      "schema": "PauseLedger/1",
+      "target": 80
+    },
+    "status": "PROPOSED"
+  },
+  "attest": {
+    "hash": "4bb7578374d77fae1b97daf3b7ad80ef423fdac2e644876ed2f30d56af1ad6a2",
+    "log": {
+      "cap": 40,
+      "chain": 61997,
+      "contract": "0x337400c02f9bb5baef6df7e5cabb2d1851a65fac",
+      "end": 110,
+      "events": [
+        {
+          "at": 10,
+          "staff": "Work is blocked until you send the missing source file. Please upload it."
+        },
+        {
+          "at": 24,
+          "staff": "We still cannot proceed without the source file. Please attach it."
+        },
+        {
+          "at": 45,
+          "reply": true
+        },
+        {
+          "at": 61,
+          "staff": "Rendering is running. You do not need to do anything."
+        },
+        {
+          "at": 88,
+          "staff": "We cannot finish until you choose the output size. Please choose one."
+        },
+        {
+          "at": 101,
+          "reply": true
+        }
+      ],
+      "id": 0,
+      "owner": "0xf53243635cb282aa2a44e7ad2c4c40e211ebdd24",
+      "peer": "0x2f63c0c89c2d0b38f0a848fd026c88d0576761c0",
+      "schema": "PauseLedger/1",
+      "target": 80
+    },
+    "receipt": {
+      "ballot": {
+        "binding": "4bb7578374d77fae1b97daf3b7ad80ef423fdac2e644876ed2f30d56af1ad6a2",
+        "labels": {
+          "m0": "ASK",
+          "m1": "ASK",
+          "m3": "INFO",
+          "m4": "ASK"
+        },
+        "prompt_bytes": 857,
+        "prompt_sha256": "cc0fa38e12787ebdc36a4938719f7dc82318b2d9bbd3b9673662531c298cc21b"
+      },
+      "bounds": {
+        "decision": "ON_TIME",
+        "max_active": {
+          "active": 70,
+          "intervals": [
+            {
+              "excluded": 35,
+              "start": 10,
+              "until": 45
+            },
+            {
+              "excluded": 5,
+              "start": 88,
+              "until": 101
+            }
+          ],
+          "late_by": 0,
+          "paused": 40
+        },
+        "min_active": {
+          "active": 70,
+          "intervals": [
+            {
+              "excluded": 35,
+              "start": 10,
+              "until": 45
+            },
+            {
+              "excluded": 5,
+              "start": 88,
+              "until": 101
+            }
+          ],
+          "late_by": 0,
+          "paused": 40
+        },
+        "uncertain_events": []
+      }
+    },
+    "receipt_hash": "4f759d5380443beb65ca622fb2464016e21833e3a8ff1aa666e379af43078a61",
+    "status": "ON_TIME"
+  },
+  "replay": {
+    "active": 70,
+    "intervals": [
+      {
+        "excluded": 35,
+        "start": 10,
+        "until": 45
+      },
+      {
+        "excluded": 5,
+        "start": 88,
+        "until": 101
+      }
+    ],
+    "late_by": 0,
+    "paused": 40
+  },
+  "finalState": {
+    "hash": "4bb7578374d77fae1b97daf3b7ad80ef423fdac2e644876ed2f30d56af1ad6a2",
+    "log": {
+      "cap": 40,
+      "chain": 61997,
+      "contract": "0x337400c02f9bb5baef6df7e5cabb2d1851a65fac",
+      "end": 110,
+      "events": [
+        {
+          "at": 10,
+          "staff": "Work is blocked until you send the missing source file. Please upload it."
+        },
+        {
+          "at": 24,
+          "staff": "We still cannot proceed without the source file. Please attach it."
+        },
+        {
+          "at": 45,
+          "reply": true
+        },
+        {
+          "at": 61,
+          "staff": "Rendering is running. You do not need to do anything."
+        },
+        {
+          "at": 88,
+          "staff": "We cannot finish until you choose the output size. Please choose one."
+        },
+        {
+          "at": 101,
+          "reply": true
+        }
+      ],
+      "id": 0,
+      "owner": "0xf53243635cb282aa2a44e7ad2c4c40e211ebdd24",
+      "peer": "0x2f63c0c89c2d0b38f0a848fd026c88d0576761c0",
+      "schema": "PauseLedger/1",
+      "target": 80
+    },
+    "receipt": {
+      "ballot": {
+        "binding": "4bb7578374d77fae1b97daf3b7ad80ef423fdac2e644876ed2f30d56af1ad6a2",
+        "labels": {
+          "m0": "ASK",
+          "m1": "ASK",
+          "m3": "INFO",
+          "m4": "ASK"
+        },
+        "prompt_bytes": 857,
+        "prompt_sha256": "cc0fa38e12787ebdc36a4938719f7dc82318b2d9bbd3b9673662531c298cc21b"
+      },
+      "bounds": {
+        "decision": "ON_TIME",
+        "max_active": {
+          "active": 70,
+          "intervals": [
+            {
+              "excluded": 35,
+              "start": 10,
+              "until": 45
+            },
+            {
+              "excluded": 5,
+              "start": 88,
+              "until": 101
+            }
+          ],
+          "late_by": 0,
+          "paused": 40
+        },
+        "min_active": {
+          "active": 70,
+          "intervals": [
+            {
+              "excluded": 35,
+              "start": 10,
+              "until": 45
+            },
+            {
+              "excluded": 5,
+              "start": 88,
+              "until": 101
+            }
+          ],
+          "late_by": 0,
+          "paused": 40
+        },
+        "uncertain_events": []
+      }
+    },
+    "receipt_hash": "4f759d5380443beb65ca622fb2464016e21833e3a8ff1aa666e379af43078a61",
+    "status": "ON_TIME"
+  }
+}
